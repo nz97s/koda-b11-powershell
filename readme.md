@@ -34,3 +34,23 @@ New-Item "A7X - Bat Country.mp3"
 
 New-Item "A7X - Beast and The Harlot.mp3"
 
+New-Item "Ariana Grande - Love Me Harder.mp3"
+
+New-Item "Ariana Grande - Break Free.mp3"
+
+New-Item "Ariana Grande - One Last Time.mp3"
+
+New-Item "Ariana Grande - Into You.mp3"
+
+New-Item "Ariana Grande - 7 rings.mp3"
+
+New-Item "Marron 5 - Payphone.mp3
+
+New-Item "Marron 5 - Maps.mp3
+
+New-Item "Marron 5 - Daylight.mp3
+
+New-Item "Marron 5 - She Will Be Loved.mp3
+
+New-Item "Marron 5 - This Love.mp3
+
